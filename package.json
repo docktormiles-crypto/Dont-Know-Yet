@@ -1,0 +1,34 @@
+{
+  "name": "ibanking-internship-radar",
+  "version": "1.0.0",
+  "description": "Resume-aware scraper, recommender, timeline, and tracker for investment banking internships.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/docktormiles-crypto/Dont-Know-Yet.git"
+  },
+  "keywords": [
+    "internships",
+    "investment-banking",
+    "scraper",
+    "resume",
+    "tracker"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/docktormiles-crypto/Dont-Know-Yet/issues"
+  },
+  "homepage": "https://github.com/docktormiles-crypto/Dont-Know-Yet#readme",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "express": "^5.2.1",
+    "multer": "^2.2.0",
+    "pdf-parse": "^2.4.5"
+  }
+}
